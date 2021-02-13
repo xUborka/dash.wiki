@@ -1,7 +1,5 @@
 2D Platformer: https://www.youtube.com/watch?v=on9nwbZngyw
-
 2D Movement: https://www.youtube.com/watch?v=dwcT-Dch0bA
-
 2D Animation: https://www.youtube.com/watch?v=hkaysu1Z-N8
 
 Mobile Touch Controls: https://www.youtube.com/watch?v=bp2PiFC9sSs
